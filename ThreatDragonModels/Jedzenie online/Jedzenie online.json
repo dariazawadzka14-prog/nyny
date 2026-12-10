@@ -815,22 +815,7 @@
                 "x": 190,
                 "y": -90
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -1017,6 +1002,81 @@
               {
                 "x": -440,
                 "y": 170
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Odpowiedź: potwierdzenie/odrzucenie",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "901e2150-b6a1-4032-92de-86a72f9d5207",
+                  "title": "New STRIDE threat",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "Provide a description for this threat",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": true,
+                  "number": 8,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Odpowiedź: potwierdzenie/odrzucenie"
+            ],
+            "id": "ab95b6bc-755e-4cb5-9f14-9fa1827388f3",
+            "source": {
+              "cell": "0d499be1-47b4-44bb-9ff0-adf322e7c9ff",
+              "port": "32b04397-c0ce-4986-ae0e-d30b1c81af5b"
+            },
+            "target": {
+              "cell": "300cf0bc-e9f1-4569-b984-be93ff8e613c",
+              "port": "d54bd70a-db47-4acb-a23a-95e22a08d6ff"
+            },
+            "vertices": [
+              {
+                "x": 1041,
+                "y": 280
+              },
+              {
+                "x": 1010,
+                "y": 250
+              },
+              {
+                "x": 950,
+                "y": 220
               }
             ]
           },
@@ -1452,62 +1512,6 @@
             },
             "width": 200,
             "height": 100,
-            "zIndex": 19,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Odpowiedź",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Odpowiedź"
-            ],
-            "id": "eff8c8b5-d718-4102-92d0-54f207cc9841",
-            "source": {
-              "x": 820,
-              "y": 280
-            },
-            "target": {
-              "cell": "0d499be1-47b4-44bb-9ff0-adf322e7c9ff",
-              "port": "32b04397-c0ce-4986-ae0e-d30b1c81af5b"
-            },
-            "vertices": [
-              {
-                "x": 910,
-                "y": 240
-              },
-              {
-                "x": 980,
-                "y": 260
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
             "zIndex": 20,
             "connector": "smooth",
             "data": {
@@ -1609,6 +1613,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 6
+    "threatTop": 9
   }
 }
