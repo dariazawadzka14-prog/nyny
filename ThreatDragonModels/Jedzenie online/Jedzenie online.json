@@ -662,7 +662,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Odpowiedz",
+              "name": "Odpowiedź",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -676,7 +676,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Odpowiedz"
+              "Odpowiedź"
             ],
             "id": "386589d1-fd6c-4caf-9ef4-b9511e9f8397",
             "source": {
@@ -686,7 +686,8 @@
             "target": {
               "cell": "300cf0bc-e9f1-4569-b984-be93ff8e613c",
               "port": "a718d7fb-8219-488a-ba55-06023217d3f4"
-            }
+            },
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -814,7 +815,17 @@
                 "x": 190,
                 "y": -90
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -896,7 +907,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Odpowiedz",
+              "name": "Odpowiedź",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -910,7 +921,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Odpowiedz"
+              "Odpowiedź"
             ],
             "id": "d1305c2c-2be2-43b7-b8da-31f95831909f",
             "source": {
@@ -1135,7 +1146,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Płątność"
+                "text": "Płatność"
               },
               "body": {
                 "stroke": "#333333",
@@ -1231,7 +1242,7 @@
             "id": "0d499be1-47b4-44bb-9ff0-adf322e7c9ff",
             "data": {
               "type": "tm.Process",
-              "name": "Płątność",
+              "name": "Płatność",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1440,7 +1451,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Odpowiedz",
+              "name": "Odpowiedź",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1454,7 +1465,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Odpowiedz"
+              "Odpowiedź"
             ],
             "id": "eff8c8b5-d718-4102-92d0-54f207cc9841",
             "source": {
@@ -1548,7 +1559,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Odpowiedz",
+              "name": "Odpowiedź",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1562,7 +1573,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Odpowiedz"
+              "Odpowiedź"
             ],
             "id": "aa5d52b3-5dbb-46e8-a5df-31337938f2d9",
             "source": {
@@ -1570,21 +1581,21 @@
               "y": 280
             },
             "target": {
-              "x": 400,
-              "y": 110
+              "cell": "6b0c097c-42eb-45e5-8874-d1fc80731bbc",
+              "port": "32b04397-c0ce-4986-ae0e-d30b1c81af5b"
             },
             "vertices": [
               {
-                "x": 335,
-                "y": 200
-              },
-              {
-                "x": 370,
-                "y": 200
+                "x": 410,
+                "y": 220
               },
               {
                 "x": 390,
-                "y": 230
+                "y": 190
+              },
+              {
+                "x": 360,
+                "y": 150
               }
             ]
           }
