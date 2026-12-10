@@ -558,66 +558,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Odpowiedz",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Odpowiedz"
-            ],
-            "id": "aa5d52b3-5dbb-46e8-a5df-31337938f2d9",
-            "source": {
-              "cell": "6b0c097c-42eb-45e5-8874-d1fc80731bbc",
-              "port": "32b04397-c0ce-4986-ae0e-d30b1c81af5b"
-            },
-            "target": {
-              "cell": "5ef5bf6e-a3e3-46a7-9d1d-d4adb3548461",
-              "port": "32b04397-c0ce-4986-ae0e-d30b1c81af5b"
-            },
-            "vertices": [
-              {
-                "x": 335,
-                "y": 200
-              },
-              {
-                "x": 370,
-                "y": 200
-              },
-              {
-                "x": 390,
-                "y": 230
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Zapytanie",
               "description": "",
               "outOfScope": false,
@@ -1578,50 +1518,75 @@
               "y": 210
             },
             "target": {
-              "x": -110,
-              "y": 20
+              "cell": "3e987f39-905b-470f-827a-1d6b6fae2e08",
+              "port": "985a4eb0-0245-4552-8c32-3758f38a75b1"
             },
             "vertices": [
               {
                 "x": -240,
                 "y": 60
               }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 21,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Odpowiedz",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Odpowiedz"
             ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            "id": "aa5d52b3-5dbb-46e8-a5df-31337938f2d9",
+            "source": {
+              "x": 490,
+              "y": 280
+            },
+            "target": {
+              "x": 400,
+              "y": 110
+            },
+            "vertices": [
+              {
+                "x": 335,
+                "y": 200
+              },
+              {
+                "x": 370,
+                "y": 200
+              },
+              {
+                "x": 390,
+                "y": 230
+              }
+            ]
           }
         ]
       }
