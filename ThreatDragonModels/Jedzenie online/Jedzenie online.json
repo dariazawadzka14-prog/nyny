@@ -1000,8 +1000,16 @@
             },
             "vertices": [
               {
+                "x": -430,
+                "y": 120
+              },
+              {
                 "x": -440,
                 "y": 170
+              },
+              {
+                "x": -410,
+                "y": 220
               }
             ]
           },
@@ -1009,8 +1017,7 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "stroke": "#333333",
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1031,26 +1038,12 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [
-                {
-                  "id": "901e2150-b6a1-4032-92de-86a72f9d5207",
-                  "title": "New STRIDE threat",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Tampering",
-                  "description": "Provide a description for this threat",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": true,
-                  "number": 8,
-                  "score": ""
-                }
-              ],
+              "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
@@ -1075,8 +1068,16 @@
                 "y": 250
               },
               {
+                "x": 990,
+                "y": 230
+              },
+              {
                 "x": 950,
                 "y": 220
+              },
+              {
+                "x": 880,
+                "y": 240
               }
             ]
           },
@@ -1214,8 +1215,8 @@
                 "text": "Płatność"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1312,12 +1313,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "2b0ba192-a9f5-43fb-9c8c-7387bbf05803",
+                  "title": "Awaria systemu płatności",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "Daria chciała zamówić sobie jedzenie i dokonała płatności za zamówienie, jednak z powodu błędu systemu płatności transakcja nie została poprawnie zarejestrowana. W wyniku tego pojawił się problem z potwierdzeniem, czy płatność została wykonana, przez co Daria nie miała pewności, czy jej zamówienie zostało opłacone.",
+                  "mitigation": "Aby ograniczyć ryzyko, należy zapisywać wszystkie wykonane transakcje w systemie oraz generować potwierdzenia płatności dla klientów. Dzięki temu w przypadku wystąpienia błędu będzie można sprawdzić, czy Daria dokonała płatności i uniknąć sytuacji, w której nie będzie można potwierdzić wykonania transakcji.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 10,
+                  "score": "2"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -1613,6 +1636,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 9
+    "threatTop": 10
   }
 }
